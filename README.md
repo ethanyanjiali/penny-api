@@ -1,5 +1,7 @@
 # Penny API [![CircleCI](https://circleci.com/gh/ethanyanjiali/penny-api/tree/master.svg?style=svg)](https://circleci.com/gh/ethanyanjiali/penny-api/tree/master)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Penny (http://mypenny.co) is a free tool to help people split complicated group expenses with their friends. The service is launched in 2016 and 
 getting more and more popular nowadays because it's so easy to use. Not like other group expense tool, Penny doesn't
 require sign up or login. You just need to share the URL to your friends, then everyone can start filling the expense they paid 
